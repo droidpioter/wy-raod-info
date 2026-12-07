@@ -1,0 +1,6 @@
+{
+  "name": "WyoRoad 80",
+  "description": "Aktualny stan dróg w Wyoming (I-80, I-25, I-90) oraz zmienne limity prędkości (VSL) dla kierowców ciężarówek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
